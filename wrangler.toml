@@ -1,0 +1,7 @@
+name = "stickman-bridge"
+main = "src/index.js"
+compatibility_date = "2026-12-10"
+
+[[kv_namespaces]]
+binding = "BRIDGE_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
